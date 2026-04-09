@@ -1,0 +1,187 @@
+.review-page{
+  padding: 60rem 0 100rem;
+  &__wrap{
+    display: flex;
+    gap: 24rem;
+    justify-content: space-between;
+  }
+  &__form{
+    display: grid;
+    grid-template-columns: minmax(320rem, 1fr) 698rem;
+    grid-template-areas:
+        "top total"
+        "form total";
+    gap: 48rem 64rem;
+    align-items: start;
+    .review-page__top{  grid-area: top;}
+    .review-page__total{ grid-area: total;}
+    .review-page__form-page{grid-area: form;}
+    form{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30rem 16rem;
+      .modal-input{
+        width: calc(50% - 8rem);
+        &._full{
+          width: 100%;
+        }
+      }
+      .form-rating{
+        width: 100%;
+      }
+    }
+    &-page{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16rem;
+      .modal-input{
+        margin-bottom: 30rem;
+        width: calc(50% - 8rem);
+        &._full{
+          width: 100%;
+        }
+      }
+    }
+  }
+  &__total{
+    width: 100%;
+    max-width: 698rem;
+    font: $bodyM;
+  }
+  &__title{
+    font: $h3;
+    margin-bottom: 24rem;
+    max-width:685rem;
+  }
+  &__text{
+    color: #585858;
+    font: $bodyM;
+    margin-bottom: 24rem;
+  }
+  &__grade{
+    display: flex;
+    gap: 12rem;
+    margin-bottom: 14rem;
+    span{
+      font: $h5;
+    }
+    ul{
+      display: flex;
+      li{
+        width: 24rem;
+        height: 24rem;
+        img{
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+  &__stars{
+    margin-bottom: 14rem;
+  }
+  &__list{
+    li{
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      padding: 2rem;
+      span{
+        font: $bodyM;
+        &:first-child{
+          min-width: 90rem;
+        }
+        &:last-child{
+          min-width: 42rem;
+          text-align: right;
+        }
+        &.progress{
+          width: 100%;
+          background-color: rgba($default, .1);
+          height: 17rem;
+          position: relative;
+          .progress-bg{
+            background-color: $primary;
+            height: 100%;
+            position: absolute;
+            left: 0;
+            top: 0;
+            min-width: 0;
+          }
+        }
+      }
+    }
+  }
+}
+.form-rating {
+  &__label {
+    display: block;
+    margin-bottom: 8rem;
+    font: $bodyL;
+    line-height: 1.4;
+  }
+  &__stars {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 8px;
+    input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+
+      &:hover {
+        transform: scale(1.08);
+      }
+
+      svg {
+        width: 34rem;
+        height: 34rem;
+        display: block;
+
+        path {
+          fill: transparent;
+          stroke: $primary;
+          transition: fill 0.2s ease;
+        }
+      }
+    }
+
+    label:hover svg path,
+    label:hover ~ label svg path {
+      fill: $primary;
+    }
+
+    input:checked + label svg path,
+    input:checked + label ~ label svg path {
+      fill: $primary;
+    }
+  }
+}
+.modal-input{
+  input, textarea, select{
+    outline: none;
+    width: 100%;
+    background-color: transparent;
+    padding: 17rem 0;
+    border: 0;
+    border-bottom: 1rem solid rgba($default, .5);
+    font: $bodyM;
+    &:focus{
+      border-bottom-color: $default;
+    }
+  }
+  textarea{
+    height: 70rem;
+    resize: none;
+  }
+}

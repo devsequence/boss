@@ -1,0 +1,36 @@
+// genearl
+$white: #fff;
+$black: #000;
+
+// main
+$default: #B3B3B3;
+$default-100: #F5F5F5;
+$default-200: #E0E0E0;
+$stroke: #E5DDCD;
+$strokeLight: rgba($white, .15);
+$bg: #141414;
+$light: #DEDEDD;
+$primary: #CDA05D;
+$primary-hover: #E8A41A;
+$secondary: #D1C19A;
+
+$gradient: linear-gradient(0deg, rgba(15, 15, 16, 1) 0%, rgba(20, 20, 20, 1) 100%);
+
+
+
+$red: #C12716;
+
+// info
+
+$danger: #FE0000;
+$success: #1FA956;
+$info: #26badf;
+$warning: #fbf8db;
+
+// mixins
+
+@mixin linear-gradient($direction, $fromColor, $toColor) {
+  background-color: $fromColor;
+  background-image: linear-gradient($direction, $fromColor, $toColor);
+}
+

@@ -1,0 +1,62 @@
+@font-face {
+    font-family: 'DM Sans Italic';
+    src: url('../fonts/DM_Sans/DMSans-Italic-VariableFont_opsz,wght.ttf');
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'DM Sans';
+    src: url('../fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Anton';
+    src: url('../fonts/Anton/Anton-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Open Sauce Sans';
+    src: url('../fonts/open-sauce-sans-normal.ttf');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../fonts/Manrope/Manrope-VariableFont_wght.ttf');
+    font-weight: 200 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+$Anton: "Anton", sans-serif ;
+$Manrope: "Manrope", sans-serif ;
+
+
+$h1 : 400 96rem/100% $Anton;
+$h2 : 400 48rem/110% $Anton;
+$h3 : 400 32rem/120% $Anton;
+$h4 : 400 24rem/110% $Anton;
+$h5 : 300 26rem/120% $Anton;
+
+$h1m : 200 48rem/110% $Anton;
+$h2m : 200 42rem/42rem $Anton;
+$h3m : 400 20rem/29rem $Anton;
+$h4m : 400 18rem/140% $Anton;
+$h5m : 400 18rem/126% $Anton;
+
+$button : 600 16rem/140% $Manrope;
+$nav : 500 16rem/140% $Manrope;
+$body : 500 16rem/140% $Manrope;
+$bodyL : 400 24rem/140% $Manrope;
+$bodyS : 500 14rem/110% $Manrope;
+
+$bodyM : 300 16rem/130% $Manrope;
+

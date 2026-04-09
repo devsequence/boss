@@ -1,0 +1,88 @@
+.portfolio{
+  .top-title{
+    margin: 0 auto 24rem;
+  }
+  .top-text{
+    margin: 0 auto 24rem;
+    color: #585858;
+  }
+
+  &-filter{
+    margin-bottom: 52rem;
+    ul{
+      display: flex;
+      gap: 4rem;
+      justify-content: center;
+      a{
+        padding: 8rem 24rem;
+        border-radius: 4rem;
+        font: $button;
+        border: 1rem solid $primary;
+        color: $default;
+        &.active ,&:hover{
+          color: $white;
+          background-color: $default;
+          border-color:$default;
+        }
+      }
+    }
+  }
+  &-wrap{
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1920rem;
+    margin: 0 auto;
+    padding: 30rem 16rem 0;
+    position: relative;
+    &:before{
+      position: absolute;
+      content: '';
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 1rem;
+      background-color: #DEDEDD;
+    }
+    &:after{
+      position: absolute;
+      content: '';
+      left: 0;
+      right: 0;
+      margin: 0 auto;
+      top: 30rem;
+      width: 1rem;
+      height: calc(100% - 30rem);
+      background-color: #DEDEDD;
+    }
+  }
+  &-item{
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+    z-index: 4;
+    padding: 0 24rem 0 24rem;
+    img, video{
+      width: 100%;
+      height: 100%;
+      max-height: 655rem;
+      object-fit: cover;
+      border-radius: 6rem;
+    }
+  }
+  .item-hr{
+    height: 60rem;
+    width: 100%;
+    z-index: 2;
+    background-color: $white;
+    position: relative;
+    &:before{
+      position: absolute;
+      content: '';
+      left: -16rem;
+      top: 50%;
+      width: calc(100% + 32rem);
+      height: 1rem;
+      background-color: #DEDEDD;
+    }
+  }
+}
